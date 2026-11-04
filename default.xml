@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <default sync-j="8" revision="wrynose"/>
+  <remote name="browser" fetch="https://github.com/OSSystems"/>
+  <remote name="clang"   fetch="https://github.com/kraj"/>
+  <remote name="digi"    fetch="https://github.com/digi-embedded"/>
+  <remote name="flutter" fetch="https://github.com/meta-flutter"/>
+  <remote name="fsl"     fetch="https://github.com/Freescale"/>
+  <remote name="igl"     fetch="https://github.com/Igalia"/>
+  <remote name="nxp"     fetch="https://github.com/nxp-imx"/>
+  <remote name="qt6"     fetch="https://code.qt.io/yocto"/>
+  <remote name="swu"     fetch="https://github.com/sbabic"/>
+  <remote name="stm"     fetch="https://github.com/STMicroelectronics"/>
+  <remote name="timesys" fetch="https://github.com/TimesysGit"/>
+  <remote name="wlf"     fetch="https://github.com/wolfSSL"/>
+  <remote name="oe"      fetch="https://git.openembedded.org"/>
+  <remote name="yocto"   fetch="https://git.yoctoproject.org"/>
+
+  <project name="meta-digi.git" path="sources/meta-digi" remote="digi" revision="wrynose">
+    <copyfile src="sdk/mkproject.sh" dest="mkproject.sh"/>
+  </project>
+  <!-- Yocto Layers -->
+  <project name="bitbake.git" path="sources/bitbake" remote="oe" revision="2.18"/>
+  <project name="openembedded-core.git" path="sources/openembedded-core" remote="oe" revision="wrynose"/>
+  <project name="meta-yocto.git" path="sources/meta-yocto" remote="yocto" revision="wrynose"/>
+  <project name="meta-clang.git" path="sources/meta-clang" remote="clang" revision="wrynose"/>
+  <project name="meta-openembedded.git" path="sources/meta-openembedded" remote="oe" revision="wrynose"/>
+  <!-- NXP Layers -->
+  <project name="meta-freescale.git" path="sources/meta-freescale" remote="yocto" revision="wrynose"/>
+  <project name="meta-freescale-ml.git" path="sources/meta-freescale-ml" remote="fsl" revision="wrynose"/>
+  <project name="meta-imx.git" path="sources/meta-imx" remote="nxp" revision="wrynose-6.18.20-2.0.0"/>
+  <!-- STM Layers -->
+  <project name="meta-st-stm32mp.git" path="sources/meta-st-stm32mp" remote="stm" revision="bcadba4d92cbfeba7b7a876c2e828f37a70d0d0a"/>
+  <project name="meta-st-x-linux-ai.git" path="sources/meta-st-x-linux-ai" remote="stm" revision="scarthgap"/>
+  <project name="meta-st-x-linux-isp.git" path="sources/meta-st-x-linux-isp" remote="stm" revision="scarthgap"/>
+  <!-- Additional Layers -->
+  <project name="meta-arm.git" path="sources/meta-arm" remote="yocto" revision="wrynose"/>
+  <project name="meta-browser.git" path="sources/meta-browser" remote="browser" revision="407e3ac990f5ed466cb76e5002f918860503799c"/>
+  <project name="meta-qt6.git" path="sources/meta-qt6" remote="qt6" revision="6.11"/>
+  <project name="meta-timesys.git" path="sources/meta-timesys" remote="timesys" revision="wrynose"/>
+  <project name="meta-virtualization.git" path="sources/meta-virtualization" remote="yocto" revision="wrynose"/>
+  <project name="meta-flutter.git" path="sources/meta-flutter" remote="flutter" revision="wrynose"/>
+  <project name="meta-swupdate.git" path="sources/meta-swupdate" remote="swu" revision="wrynose"/>
+  <project name="meta-webkit.git" path="sources/meta-webkit" remote="igl" revision="wrynose"/>
+  <project name="meta-wolfssl.git" path="sources/meta-wolfssl" remote="wlf" revision="master"/>
+  <project name="meta-selinux.git" path="sources/meta-selinux" remote="yocto" revision="wrynose"/>
+</manifest>

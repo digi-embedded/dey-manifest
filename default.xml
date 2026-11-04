@@ -16,32 +16,32 @@
   <remote name="oe"      fetch="https://git.openembedded.org"/>
   <remote name="yocto"   fetch="https://git.yoctoproject.org"/>
 
-  <project name="meta-digi.git" path="sources/meta-digi" remote="digi" revision="wrynose">
+  <project name="meta-digi.git" path="sources/meta-digi" remote="digi" revision="12404468b1efb1a790edc41138b643b7f1008f2b">
     <copyfile src="sdk/mkproject.sh" dest="mkproject.sh"/>
   </project>
   <!-- Yocto Layers -->
-  <project name="bitbake.git" path="sources/bitbake" remote="oe" revision="2.18"/>
-  <project name="openembedded-core.git" path="sources/openembedded-core" remote="oe" revision="wrynose"/>
-  <project name="meta-yocto.git" path="sources/meta-yocto" remote="yocto" revision="wrynose"/>
-  <project name="meta-clang.git" path="sources/meta-clang" remote="clang" revision="wrynose"/>
-  <project name="meta-openembedded.git" path="sources/meta-openembedded" remote="oe" revision="wrynose"/>
+  <project name="bitbake.git" path="sources/bitbake" remote="oe" revision="6e260eb6ab1631607ea414d9ff8ede1155faa5d9"/>
+  <project name="openembedded-core.git" path="sources/openembedded-core" remote="oe" revision="ae5a301091f5b0574ea7444aab40b309b6d9f3f2"/>
+  <project name="meta-yocto.git" path="sources/meta-yocto" remote="yocto" revision="79b6d87030178bed0088ad3b00aa6dfbabac37c4"/>
+  <project name="meta-clang.git" path="sources/meta-clang" remote="clang" revision="ef0d22f21910a0c30c967eeb17d8f209806e2d81"/>
+  <project name="meta-openembedded.git" path="sources/meta-openembedded" remote="oe" revision="c734c2cb9713dbd6d50697a9f6c25ebdf3ae589e"/>
   <!-- NXP Layers -->
-  <project name="meta-freescale.git" path="sources/meta-freescale" remote="yocto" revision="wrynose"/>
-  <project name="meta-freescale-ml.git" path="sources/meta-freescale-ml" remote="fsl" revision="wrynose"/>
-  <project name="meta-imx.git" path="sources/meta-imx" remote="nxp" revision="wrynose-6.18.20-2.0.0"/>
+  <project name="meta-freescale.git" path="sources/meta-freescale" remote="yocto" revision="0d494991c90f33a16b9a39cd11bc817518aada03"/>
+  <project name="meta-freescale-ml.git" path="sources/meta-freescale-ml" remote="fsl" revision="1330790bc6cdd3808260a16383d928e05a0e0eeb"/>
+  <project name="meta-imx.git" path="sources/meta-imx" remote="nxp" revision="7163fab7d8923da56d5cf8a29c05ae4edab3ac2f"/>
   <!-- STM Layers -->
   <project name="meta-st-stm32mp.git" path="sources/meta-st-stm32mp" remote="stm" revision="bcadba4d92cbfeba7b7a876c2e828f37a70d0d0a"/>
   <project name="meta-st-x-linux-ai.git" path="sources/meta-st-x-linux-ai" remote="stm" revision="scarthgap"/>
   <project name="meta-st-x-linux-isp.git" path="sources/meta-st-x-linux-isp" remote="stm" revision="scarthgap"/>
   <!-- Additional Layers -->
-  <project name="meta-arm.git" path="sources/meta-arm" remote="yocto" revision="wrynose"/>
+  <project name="meta-arm.git" path="sources/meta-arm" remote="yocto" revision="673e8d7c5dcd14de58092eb73e6ecc5eee5c1735"/>
   <project name="meta-browser.git" path="sources/meta-browser" remote="browser" revision="407e3ac990f5ed466cb76e5002f918860503799c"/>
-  <project name="meta-qt6.git" path="sources/meta-qt6" remote="qt6" revision="6.11"/>
-  <project name="meta-timesys.git" path="sources/meta-timesys" remote="timesys" revision="wrynose"/>
-  <project name="meta-virtualization.git" path="sources/meta-virtualization" remote="yocto" revision="wrynose"/>
-  <project name="meta-flutter.git" path="sources/meta-flutter" remote="flutter" revision="wrynose"/>
-  <project name="meta-swupdate.git" path="sources/meta-swupdate" remote="swu" revision="wrynose"/>
-  <project name="meta-webkit.git" path="sources/meta-webkit" remote="igl" revision="wrynose"/>
-  <project name="meta-wolfssl.git" path="sources/meta-wolfssl" remote="wlf" revision="master"/>
-  <project name="meta-selinux.git" path="sources/meta-selinux" remote="yocto" revision="wrynose"/>
+  <project name="meta-qt6.git" path="sources/meta-qt6" remote="qt6" revision="ec98b3ab1c8deeab9412ef6cbfd55729dc567b01"/>
+  <project name="meta-timesys.git" path="sources/meta-timesys" remote="timesys" revision="f35d14b3d5b9fae60be4c9aeed93a64810421c64"/>
+  <project name="meta-virtualization.git" path="sources/meta-virtualization" remote="yocto" revision="18d58082b2458cf85438ac6e0f2f1fd0153318cb"/>
+  <project name="meta-flutter.git" path="sources/meta-flutter" remote="flutter" revision="46ef6e3b1b5c92a283f6ae340438bf05b57c584d"/>
+  <project name="meta-swupdate.git" path="sources/meta-swupdate" remote="swu" revision="b5dcb9511266bc62f9b2277f95bbd67ae995e79e"/>
+  <project name="meta-webkit.git" path="sources/meta-webkit" remote="igl" revision="0546cc09a47bf900fc663026fc9e05d52cd9663f"/>
+  <project name="meta-wolfssl.git" path="sources/meta-wolfssl" remote="wlf" revision="e229d76e13166da543d2d29d4569a5b589b6193a"/>
+  <project name="meta-selinux.git" path="sources/meta-selinux" remote="yocto" revision="1c3a699f363167571ab39fecb0fe6f56691a4e20"/>
 </manifest>

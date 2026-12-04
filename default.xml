@@ -40,7 +40,7 @@
   <project name="meta-timesys.git" path="sources/meta-timesys" remote="timesys" revision="wrynose"/>
   <project name="meta-virtualization.git" path="sources/meta-virtualization" remote="yocto" revision="wrynose"/>
   <project name="meta-flutter.git" path="sources/meta-flutter" remote="flutter" revision="wrynose"/>
-  <project name="meta-swupdate.git" path="sources/meta-swupdate" remote="swu" revision="b5dcb9511266bc62f9b2277f95bbd67ae995e79e"/>
+  <project name="meta-swupdate.git" path="sources/meta-swupdate" remote="swu" revision="21b7ae9235412bb234b1fef493d5a3eec72a13e2"/>
   <project name="meta-webkit.git" path="sources/meta-webkit" remote="igl" revision="wrynose"/>
   <project name="meta-wolfssl.git" path="sources/meta-wolfssl" remote="wlf" revision="master"/>
   <project name="meta-selinux.git" path="sources/meta-selinux" remote="yocto" revision="wrynose"/>

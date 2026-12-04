@@ -26,7 +26,7 @@
   <project name="meta-clang.git" path="sources/meta-clang" remote="clang" revision="wrynose"/>
   <project name="meta-openembedded.git" path="sources/meta-openembedded" remote="oe" revision="wrynose"/>
   <!-- NXP Layers -->
-  <project name="meta-freescale.git" path="sources/meta-freescale" remote="yocto" revision="0d494991c90f33a16b9a39cd11bc817518aada03"/>
+  <project name="meta-freescale.git" path="sources/meta-freescale" remote="yocto" revision="d5003dedf10ecf082bbfe8f8c74f1f31e9313639"/>
   <project name="meta-freescale-ml.git" path="sources/meta-freescale-ml" remote="fsl" revision="wrynose"/>
   <project name="meta-imx.git" path="sources/meta-imx" remote="nxp" revision="wrynose-6.18.20-2.0.0"/>
   <!-- STM Layers -->

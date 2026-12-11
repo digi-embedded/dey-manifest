@@ -1,5 +1,51 @@
 <!-- DEY Toolchains file descriptor -->
 <toolchains>
+	<!-- DEY 6.0-r1 -->
+	<!-- ConnectCore 95 DVK -->
+	<toolchain>
+		<dey-version>6.0-r1-20261103011827</dey-version>
+		<platform>ccimx95-dvk</platform>
+		<image-name>dey-toolchain</image-name>
+		<url>http://ftp1.digi.com/support/digiembeddedyocto/6.0/r1/sdk/ccimx95-dvk/xwayland/dey-toolchain-ccimx95-dvk-6.0-r1.sh</url>
+		<checksum>2a9be4d239fd7a4e68b95970c6e80ade</checksum>
+	</toolchain>
+
+	<!-- ConnectCore 91 DVK -->
+	<toolchain>
+		<dey-version>6.0-r1-20261102232001</dey-version>
+		<platform>ccimx91-dvk</platform>
+		<image-name>dey-toolchain</image-name>
+		<url>http://ftp1.digi.com/support/digiembeddedyocto/6.0/r1/sdk/ccimx91-dvk/fb/dey-toolchain-ccimx91-dvk-6.0-r1.sh</url>
+		<checksum>c09c7d746a12520839a63a995851df79</checksum>
+	</toolchain>
+
+	<!-- ConnectCore 93 DVK -->
+	<toolchain>
+		<dey-version>6.0-r1-20261102232642</dey-version>
+		<platform>ccimx93-dvk</platform>
+		<image-name>dey-toolchain</image-name>
+		<url>http://ftp1.digi.com/support/digiembeddedyocto/6.0/r1/sdk/ccimx93-dvk/xwayland/dey-toolchain-ccimx93-dvk-6.0-r1.sh</url>
+		<checksum>e3f2897fc529961a57aa6c554b8f9997</checksum>
+	</toolchain>
+
+	<!-- ConnectCore 6UL SBC Pro -->
+	<toolchain>
+		<dey-version>6.0-r1-20261103004947</dey-version>
+		<platform>ccimx6ulsbc</platform>
+		<image-name>dey-toolchain</image-name>
+		<url>http://ftp1.digi.com/support/digiembeddedyocto/6.0/r1/sdk/ccimx6ulsbc/xwayland/dey-toolchain-ccimx6ulsbc-6.0-r1.sh</url>
+		<checksum>d71b3e68b2c5dd944d2659ea1cadd19a</checksum>
+	</toolchain>
+
+	<!-- ConnectCore 6UL SBC Express -->
+	<toolchain>
+		<dey-version>6.0-r1-20261103013658</dey-version>
+		<platform>ccimx6ulstarter</platform>
+		<image-name>dey-toolchain</image-name>
+		<url>http://ftp1.digi.com/support/digiembeddedyocto/6.0/r1/sdk/ccimx6ulstarter/fb/dey-toolchain-ccimx6ulstarter-6.0-r1.sh</url>
+		<checksum>5e26469af8534a9bc07b7ee298213e94</checksum>
+	</toolchain>
+
 	<!-- DEY 5.0-r4 -->
 	<!-- ConnectCore 95 DVK -->
 	<toolchain>
